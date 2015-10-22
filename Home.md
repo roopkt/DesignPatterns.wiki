@@ -1,5 +1,8 @@
 Welcome to the DesignPatterns wiki!
-## Creational Patterns
+# Creational Patterns
+  * A class creational pattern uses inheritance to vary the class that's instantiated, whereas an object creational pattern will delegate instantiation to another object. 
+  * The creational patterns give you a lot of flexibility in what gets created, who creates it, how it gets created, and when.
+
 ### Abstract Factory	
     Creates an instance of several families of classes
 ###   Builder
