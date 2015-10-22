@@ -13,11 +13,18 @@ Welcome to the DesignPatterns wiki!
       Separates object construction from its representation
 
  ### Factory Method 
-Creates an instance of several derived classes. 
+      Creates an instance of several derived classes. 
 Frameworks use abstract classes to define and maintain relationships between objects. 
 A framework is often responsible for creating these objects as well.
 This creates a dilemma: The framework must instantiate classes, but it only knows about abstract classes, which it cannot instantiate.
-The Factory Method pattern offers a solution. It encapsulates the knowledge of which subclass to create and moves this knowledge out of the framework.       
+The Factory Method pattern offers a solution. It encapsulates the knowledge of which subclass to create and moves this knowledge out of the framework. 
+
+
+Use the Factory Method pattern when
+* a class can't anticipate the class of objects it must create.
+* a class wants its subclasses to specify the objects it creates.
+* classes delegate responsibility to one of several helper subclasses, and you want to localize the knowledge of
+which helper subclass is the delegate.      
 
  ### Prototype 
       A fully initialized instance to be copied or cloned
